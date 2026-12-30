@@ -117,3 +117,4 @@ Never commit `.env`, passwords, API secrets, private keys, or Firebase service-a
 5. Under **Environment Variables**, add all six `VITE_FIREBASE_*` variables from your local `.env`.
 6. Click **Deploy** and test registration, login, protected dashboard access, and logout on your live URL.
 7. *(Optional)* In Firebase Console → **Authentication → Settings → Authorized domains**, verify your Vercel domain is allowed if prompted.
+"# mini-project" 
