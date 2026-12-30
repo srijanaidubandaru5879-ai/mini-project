@@ -57,6 +57,8 @@ export function getAuthErrorMessage(error: unknown): string {
       return 'Network error. Please check your internet connection and try again.';
     case 'auth/operation-not-allowed':
       return 'Email/Password sign-in is not enabled in Firebase Console yet.';
+    case 'auth/configuration-not-found':
+      return 'Firebase Authentication is not set up yet. Open Firebase Console → Authentication → click "Get started" and enable Email/Password.';
     default:
       if (error instanceof Error && error.message) {
         return error.message;
